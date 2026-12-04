@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #2B1A0E;
+    background-color: #65B845;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Clash of Clans Inspired Village Canvas & Textured Surfaces */
+.coc-grass-canvas {
+  background-color: #5CB03B;
+  background-image:
+    radial-gradient(circle at 20% 18%, rgba(163, 230, 53, 0.25) 0%, transparent 45%),
+    radial-gradient(circle at 82% 80%, rgba(40, 91, 53, 0.35) 0%, transparent 50%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(40, 91, 53, 0.08) 0px,
+      rgba(40, 91, 53, 0.08) 16px,
+      rgba(134, 214, 82, 0.08) 16px,
+      rgba(134, 214, 82, 0.08) 32px
+    );
+}
+
+.coc-wood-bar {
+  background: linear-gradient(180deg, #8B542C 0%, #6A3E20 65%, #57341F 100%);
+  border-bottom: 4px solid #3D2212;
+  box-shadow: 0 4px 12px rgba(24, 14, 6, 0.28);
+}
+
+.coc-wood-panel {
+  background: linear-gradient(180deg, #7C4A25 0%, #57341F 100%);
+  border: 3px solid #3D2212;
+  box-shadow: 0 4px 0 #3D2212, inset 0 2px 0 rgba(255, 214, 90, 0.22);
+}
+
+.coc-parchment {
+  background: linear-gradient(180deg, #FFFDF5 0%, #FFF3D4 100%);
+  border: 3px solid #8B542C;
+  box-shadow: 0 5px 0 #57341F, 0 10px 22px rgba(34, 22, 10, 0.18);
+}
+
+.coc-stone-panel {
+  background: linear-gradient(180deg, #F4F5F7 0%, #E3E7EC 100%);
+  border: 3px solid #5B6470;
+  box-shadow: 0 5px 0 #3B424C, inset 0 2px 0 #FFFFFF;
+}
+
+.coc-gold-frame {
+  background: linear-gradient(180deg, #FFF7DB 0%, #FFE8A3 100%);
+  border: 3px solid #B45309;
+  box-shadow: 0 5px 0 #78350F, 0 12px 24px rgba(34, 22, 10, 0.22);
+}
+
+.coc-elixir-card {
+  background: linear-gradient(180deg, #FAF5FF 0%, #F1E5FF 100%);
+  border: 2.5px solid #7E22CE;
+  box-shadow: 0 4px 0 #49316C;
+}
+
+/* Tactile 3D Fantasy Game Buttons */
+.coc-btn-green {
+  background: linear-gradient(180deg, #74D24C 0%, #4EA52C 55%, #3C8820 100%);
+  color: #FFFFFF;
+  text-shadow: 0 1.5px 0 #1E4610;
+  border: 2.5px solid #1E4610;
+  box-shadow: 0 4px 0 #1E4610, inset 0 2px 0 rgba(255, 255, 255, 0.4);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), filter 120ms ease;
+}
+.coc-btn-green:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+.coc-btn-green:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #1E4610;
+}
+
+.coc-btn-gold {
+  background: linear-gradient(180deg, #FFE26A 0%, #F5BD37 55%, #D9920B 100%);
+  color: #3D2212;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.55);
+  border: 2.5px solid #78350F;
+  box-shadow: 0 4px 0 #78350F, inset 0 2px 0 rgba(255, 255, 255, 0.65);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), filter 120ms ease;
+}
+.coc-btn-gold:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+.coc-btn-gold:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #78350F;
+}
+
+.coc-btn-elixir {
+  background: linear-gradient(180deg, #B57CEB 0%, #9D65D7 55%, #793EB9 100%);
+  color: #FFFFFF;
+  text-shadow: 0 1.5px 0 #49316C;
+  border: 2.5px solid #49316C;
+  box-shadow: 0 4px 0 #49316C, inset 0 2px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), filter 120ms ease;
+}
+.coc-btn-elixir:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+.coc-btn-elixir:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #49316C;
+}
+
+.coc-btn-sky {
+  background: linear-gradient(180deg, #62C3EC 0%, #2B92C9 60%, #1B72A3 100%);
+  color: #FFFFFF;
+  text-shadow: 0 1.5px 0 #10496B;
+  border: 2.5px solid #10496B;
+  box-shadow: 0 4px 0 #10496B, inset 0 2px 0 rgba(255, 255, 255, 0.4);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), filter 120ms ease;
+}
+.coc-btn-sky:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.coc-title-emboss {
+  text-shadow: 0 3px 0 #3D2212, 0 5px 10px rgba(0, 0, 0, 0.35);
+}
+
+@keyframes cocOrbFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes cocCloudDrift {
+  0% { transform: translateX(-18px); }
+  50% { transform: translateX(18px); }
+  100% { transform: translateX(-18px); }
+}
+
+@keyframes cocFlagWave {
+  0%, 100% { transform: skewY(0deg); }
+  50% { transform: skewY(-5deg); }
+}
+
+.coc-orb-float {
+  animation: cocOrbFloat 3.6s ease-in-out infinite;
+}
+
+.coc-cloud-drift {
+  animation: cocCloudDrift 22s ease-in-out infinite;
+}
+
+.coc-flag-wave {
+  animation: cocFlagWave 2.4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: left center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+  .coc-orb-float,
+  .coc-cloud-drift,
+  .coc-flag-wave {
+    animation: none !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .print-report {
+    border: 2px solid #8B542C !important;
+    box-shadow: none !important;
+  }
+}
